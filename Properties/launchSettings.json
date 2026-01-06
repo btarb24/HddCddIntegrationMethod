@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "HddCddIntegrationMethod": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\btarb\\Downloads\\Porch temp-data-2024-01-26 23_06_01.csv\""
+    }
+  }
+}
